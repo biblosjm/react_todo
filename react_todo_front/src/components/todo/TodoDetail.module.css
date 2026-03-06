@@ -1,0 +1,58 @@
+.div_wrap {
+  background-color: #fff;
+  border-radius: 8px;
+  margin-top: 40px;
+}
+.div_top {
+  border-bottom: 1px solid #ccc;
+  padding: 24px;
+}
+.div_mid {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.div_bottom {
+  padding: 24px;
+}
+.title_ul {
+  display: flex;
+  justify-content: space-between;
+  list-style-type: none;
+}
+.badge1 {
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-weight: 500;
+  font-size: 12px;
+  background-color: var(--color1);
+  color: #fff;
+}
+.badge2 {
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-weight: 500;
+  font-size: 12px;
+  background-color: #aaa;
+  color: #fff;
+}
+.content_ul {
+  list-style-type: none;
+}
+.content_ul > li {
+  font-weight: 500;
+}
+.button_wrap {
+  display: flex;
+  gap: 20px;
+}
+.button_wrap > button {
+  width: 100%;
+  border: none;
+  border-radius: 4px;
+  padding: 12px 14px;
+  background-color: var(--color1);
+  color: #fff;
+  cursor: pointer;
+}
